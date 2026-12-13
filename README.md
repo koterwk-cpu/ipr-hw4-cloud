@@ -3,7 +3,7 @@
 Котлечков Егор, группа 261
 
 Ожидаемая оценка — 8 + 2 за Terraform. Инфраструктура уровня (балансировщик со
-связанными ресурсами, backend-ВМ, правила доступа) описана в `tf/`.
+связанными ресурсами, backend-ВМ, правила доступа) описана в `tf/`. Скриншоты для бонуса за terraform на 6 баллов находятся в `screenshots\screenshots_6`
 
 Инфраструктура развёрнута в Яндекс Облаке. После снятия скриншотов удалена командой
 `terraform destroy`, текущих ресурсов в облаке нет.
@@ -13,6 +13,7 @@
 - `tf/` — Terraform-конфигурация (сеть, подсети, группы безопасности, ВМ, NLB).
 - `tf/README.md` — переменные, учётные данные и команды запуска.
 - `screenshots/` — скриншоты консоли и терминала по трём проверкам.
+- `screenshots/screenshots_6` — скриншоты для бонуса за 6 баллов.
 
 ## Инфраструктура
 
@@ -163,7 +164,6 @@ hw4-web
 {"message": "Hello from vm-2", "hostname": "vm-2"}
 {"message": "Hello from vm-1", "hostname": "vm-1"}
 {"message": "Hello from vm-2", "hostname": "vm-2"}
-{"message": "Hello from vm-1", "hostname": "vm-1"}
 {"message": "Hello from vm-1", "hostname": "vm-1"}
 {"message": "Hello from vm-2", "hostname": "vm-2"}
 ```
